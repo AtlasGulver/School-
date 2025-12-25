@@ -1,0 +1,115 @@
+atlas-school/
+  README.md
+  school.json
+  models.py
+{
+  "school_name": "Atlas Okulu",
+
+  "grades": [
+    "Grade 1",
+    "Grade 2",
+    "Grade 3",
+    "Grade 4",
+    "Grade 5",
+    "Grade 6",
+    "Grade 7",
+    "Grade 8",
+    "Grade 9",
+    "Grade 10",
+    "Grade 11",
+    "Grade 12"
+  ],
+
+  "subjects": [
+    "Matematik",
+    "Türkçe",
+    "Tarih",
+    "T.C. İnkılap Tarihi ve Atatürkçülük",
+    "Fizik",
+    "Kimya",
+    "İngilizce",
+    "Almanca",
+    "Fransızca",
+    "İspanyolca",
+    "Sosyal Bilgiler",
+    "Hayat Bilgisi",
+    "Din Kültürü ve Ahlak Bilgisi"
+  ],
+
+  "classes": [
+    { "name": "1-A", "grade": "Grade 1" },
+    { "name": "2-A", "grade": "Grade 2" },
+    { "name": "3-A", "grade": "Grade 3" },
+    { "name": "4-A", "grade": "Grade 4" },
+    { "name": "5-A", "grade": "Grade 5" },
+    { "name": "6-A", "grade": "Grade 6" },
+    { "name": "7-A", "grade": "Grade 7" },
+    { "name": "8-A", "grade": "Grade 8" },
+    { "name": "9-A", "grade": "Grade 9" },
+    { "name": "10-A", "grade": "Grade 10" },
+    { "name": "11-A", "grade": "Grade 11" },
+    { "name": "12-A", "grade": "Grade 12" }
+  ],
+
+  "teachers": [
+    { "name": "Ahmet Yılmaz", "subject": "Matematik", "age": 44 },
+    { "name": "Ayşe Demir", "subject": "Türkçe",  "age": 39 },
+    { "name": "Mehmet Kaya", "subject": "Fizik",  "age": 47 },
+    { "name": "Elif Arslan", "subject": "Kimya","age": 41 },
+    { "name": "John Smith", "subject": "İngilizce",  "age": 46 }
+    {"name": "Efe Yılmaz", "subject": "Tarih", "age": 42}
+    {"name": "Yusuf Şahin", "subject": "T.C İnklap Tarihi ve Atatürkçülük", "age": 34}
+    {"name": "Yusuf Demir", "subject": "Almaca", "age": 48}
+    
+}
+
+    from dataclasses import dataclass
+
+@dataclass
+class Grade:
+    name: str  # Grade 1, Grade 9 ...
+
+
+@dataclass
+class Subject:
+    name: str  # Matematik, Fizik ...
+
+
+@dataclass
+class SchoolClass:
+    name: str  # 9-A
+    grade: str # Grade 9
+
+
+@dataclass
+class Teacher:
+    name: str
+    subject: str
+    nationality: str
+    age: int
+
+# Atlas Okulu
+
+Bu repo, Atlas Okulu’nun sınıf, ders ve öğretmen yapısını statik bir veri modeli olarak gösterir.
+
+## Grade Levels
+Grade 1, Grade 2, Grade 3, Grade 4, Grade 5  
+Grade 6, Grade 7, Grade 8  
+Grade 9, Grade 10, Grade 11, Grade 12
+
+## Dersler
+- Matematik
+- Türkçe
+- Tarih
+- T.C. İnkılap Tarihi ve Atatürkçülük
+- Fizik
+- Kimya
+- İngilizce, Almanca, Fransızca, İspanyolca
+- Sosyal Bilgiler
+- Hayat Bilgisi
+- Din Kültürü ve Ahlak Bilgisi
+
+## Dosyalar
+- `school.json`: Okulun tüm verisi (dersler, sınıflar, öğretmenler)
+- `models.py`: Veri modelleri (dokümantasyon amaçlı)
+
